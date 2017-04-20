@@ -107,4 +107,4 @@ Welcome to the BasicToolkits wiki!
 
 
 ## 6 总结
-![ 排序算法性能比较](file:///home/bl/wiki/排序算法比较.jpg  "排序算法性能比较")
+![ 排序算法性能比较](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1493285692&di=fccc98dcd50e1accc57ed8e51b387431&imgtype=jpg&er=1&src=http%3A%2F%2Fjy.shangxueba.com%2FGetImges%2F3105001-3108000%2F3105351%2F55516a4400010cef05000239.jpg  "排序算法性能比较")
